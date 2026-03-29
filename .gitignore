@@ -1,0 +1,8 @@
+/target
+/data
+Cargo.lock
+*.safetensors
+*.pth
+bench_results/
+
+tests/vectors/
